@@ -1,4 +1,4 @@
-# Repository Guidelines
+﻿# Repository Guidelines
 
 ## Project Structure & Module Organization
 
@@ -10,10 +10,10 @@
 
 ## Build, Test, and Development Commands
 
-- `cmake --preset Debug` — configure a debug build in `build/Debug`.
-- `cmake --build --preset Debug` — compile the firmware and verify integration changes.
-- `cmake --preset Release` — configure an optimized release build.
-- `cmake --build --preset Release` — build the release image.
+- `cmake --preset Debug` - configure a debug build in `build/Debug`.
+- `cmake --build --preset Debug` - compile the firmware and verify integration changes.
+- `cmake --preset Release` - configure an optimized release build.
+- `cmake --build --preset Release` - build the release image.
 
 Use debug builds for normal development. Run a build after any change to `Core/`, `components/`, or `CMakeLists.txt`.
 
@@ -33,8 +33,8 @@ Use debug builds for normal development. Run a build after any change to `Core/`
 
 ## Commit & Pull Request Guidelines
 
-- This workspace is currently not a Git repository, so there is no local commit history to follow.
-- If the project is moved into Git, use short Conventional Commit-style messages, for example: `feat: add axis CAN state adapter` or `refactor: wrap foc behind motor driver`.
+- This repository is now under Git. Use short Conventional Commit-style messages, for example: `feat: add axis CAN state adapter` or `refactor: wrap foc behind motor driver`.
+- Keep commits focused on one logical change at a time.
 - PRs should include: scope summary, affected paths, build result, hardware impact, and linked design docs from `docs/plans` or `docs/interfaces`.
 
 ## Agent-Specific Instructions
