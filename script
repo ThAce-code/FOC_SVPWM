@@ -1,0 +1,10 @@
+config load "F:\matlab\FOC\FOC_SVPWM\FOC_SVPWM.ioc"
+project toolchain STM32CubeIDE
+
+SetStructure Advanced
+
+project setCustomFWPath "C:\Users\19609\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.0"
+
+project generate 
+
+exit wait
